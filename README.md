@@ -10,6 +10,7 @@ wherever a repository does not carry its own:
 
 | File | Purpose |
 | --- | --- |
+| [`profile/README.md`](profile/README.md) | The organization's landing page on GitHub. |
 | [`GOVERNANCE.md`](GOVERNANCE.md) | The maintainers and how changes are made. |
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | The code of conduct. |
 | [`SECURITY.md`](SECURITY.md) | How to report a vulnerability privately. |
