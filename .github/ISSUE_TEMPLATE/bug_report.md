@@ -46,7 +46,7 @@ Add any other context about the problem here.
 
 **Why an issue rather than a pull request?**
 <!--
-With AI coding assistants, many fixes are within reach of the person who found the problem, and a pull request is usually the fastest way to one. AI-assisted pull requests are welcome, as long as you have reviewed and tested them yourself, as the pull request template asks. If you are opening an issue instead, tell us why: for example, the cause is still unclear, reproducing it needs hardware or access you do not have, or it needs a maintainer's decision first.
+With AI coding assistants, many fixes are within reach of the person who found the problem, and a pull request is usually the fastest way to one. AI-assisted pull requests are welcome, as long as you have reviewed and tested them yourself, as the pull request template asks. If you are opening an issue instead, tell us why: for example, the cause is still unclear, reproducing it needs hardware or access you do not have, or it needs a maintainer's decision first. Using AI to obtain directions, evidence, or data is still encouraged.
 -->
 
  - [ ] I confirm that this issue is relevant to the scope of this project. If you know that upstream projects are the cause of this problem, please raise the issue there.
@@ -54,7 +54,7 @@ With AI coding assistants, many fixes are within reach of the person who found t
  - [ ] I confirm that the issue is easily reproducible and explained thoroughly.
  - [ ] I confirm that relevant log files have been included as explained below. Any relevant additional log files have also been included.
  - [ ] I confirm that no portion of this issue contains credentials or other private information, and it is my own responsibility to protect my privacy.
- - [ ] I confirm that the authors of this issue do not willfully breach or infringe legal regulations, in any and all global law, regarding trademarks, trade names, logos, patents, or any and all other forms of external intellectual property, as well as adhering to software license terms of open-source and proprietary software projects.
+ - [ ] I confirm that the authors of this issue do not willfully breach or infringe legal regulations, in any and all global law, regarding trademarks, trade names, logos, patents, or any and all other forms of external intellectual property, and that they adhere to the license terms of open-source and proprietary software projects.
 
 <!--
  - ALL BUGS: read the error, then upload the log of whichever component failed. A container keeps its log files in `/tmp`.

@@ -19,10 +19,10 @@ low latency. There is nothing to install on the device you use it from. Around i
 container images for nearly a hundred applications and desktops, and SealSkin, which launches them on demand for you
 or your whole team.
 
-![Blender running on a server and streamed to a browser by Selkies](https://raw.githubusercontent.com/selkies-project/selkies/main/docs/assets/screenshot.jpg)
-
 **Hundreds of millions of pulls.** That is the total across the 96 [LinuxServer.io](https://www.linuxserver.io) desktop
 and application images now built on Selkies.
+
+![Blender running on a server and streamed to a browser by Selkies](https://raw.githubusercontent.com/selkies-project/selkies/main/docs/assets/screenshot.jpg)
 
 ## Where to start
 
